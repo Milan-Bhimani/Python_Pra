@@ -1,0 +1,31 @@
+# Deep Edition Index
+
+- `00_python_and_runtime.md`
+- `01_variables_types.md`
+- `02_strings.md`
+- `03_lists.md`
+- `04_tuples_sets.md`
+- `05_dictionaries.md`
+- `06_control_functions.md`
+- `07_python_specific_tools.md`
+- `08_comprehensions_functional.md`
+- `09_oop.md`
+- `10_exceptions_files_modules.md`
+- `11_collections.md`
+- `12_advanced_python_engineering.md`
+- `13_pra1_patterns.md`
+- `14_pra1_drills.md`
+- `15_cheatsheet.md`
+- `16_security_and_common_mistakes.md`
+- `17_final_revision_plan.md`
+- `README.md`
+- `examples/01_input_pipeline.py`
+- `examples/02_list_sorting.py`
+- `examples/03_dictionary_sorting.py`
+- `examples/04_enumerate_zip_map.py`
+- `examples/05_oop_pra.py`
+- `examples/06_counter_defaultdict.py`
+- `examples/07_first_match.py`
+- `examples/08_generator.py`
+- `examples/09_exception.py`
+- `examples/10_mutability.py`
